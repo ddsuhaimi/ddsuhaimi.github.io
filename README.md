@@ -27,7 +27,7 @@ npm run dev:stop
 
 ## Site and base path
 
-Local builds default to `/`. The existing GitHub Actions deployment defaults to `/my-portofolio` and `https://ddsuhaimi.github.io`. Configure either explicitly:
+The site is deployed from the `ddsuhaimi.github.io` repo at the root, `https://ddsuhaimi.github.io/`. Both local and CI builds default to base `/`. To test a nested base path, configure explicitly:
 
 ```sh
 SITE_URL=https://ddsuhaimi.github.io BASE_PATH=/my-portofolio npm run build

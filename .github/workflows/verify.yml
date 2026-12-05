@@ -8,8 +8,6 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    env:
-      TEST_BASE_PATH: /my-portofolio
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7

@@ -2,11 +2,9 @@
 import { defineConfig } from "astro/config";
 import tailwindcss from "@tailwindcss/vite";
 
-// Root by default for local previews; GitHub Pages keeps its existing path.
+// Served from the root of the user site (ddsuhaimi.github.io).
 const site = process.env.SITE_URL || "https://ddsuhaimi.github.io";
-const base =
-  process.env.BASE_PATH ??
-  (process.env.GITHUB_ACTIONS === "true" ? "/my-portofolio" : "/");
+const base = process.env.BASE_PATH ?? "/";
 export default defineConfig({
   site,
   base,
