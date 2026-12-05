@@ -42,7 +42,7 @@ for (const name of (await readdir(originals))
           ? "Aggregate dashboard only; no patient names or identifiers visible."
           : name === "jagoasn-1.jpg"
             ? "Dashboard captured Dec 2026 from the redesigned app; leaderboard rows (other users' names) were covered at capture time. Raw capture is kept outside the repo. Avatar and stats belong to the portfolio owner's account."
-            : /^jagoasn-(screenshot|2|4)\.jpg$/.test(name)
+            : /^jagoasn-(screenshot|2|3|4)\.jpg$/.test(name)
               ? "Redesigned app captured Dec 2026; no other users' data visible. Account avatar and results belong to the portfolio owner."
               : name.startsWith("chrommandr")
             ? "Browser chrome, tabs, address bar and desktop UI excluded."

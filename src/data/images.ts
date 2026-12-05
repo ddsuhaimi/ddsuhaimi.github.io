@@ -32,9 +32,9 @@ export const projectImages: Record<string, ProjectImages> = {
       },
       {
         image: jago3,
-        alt: "JagoASN timed question interface and question navigation",
+        alt: "JagoASN timed exam with question, answer options, countdown and answer sheet",
         caption:
-          "A timed practice exam keeps the question and test navigation together.",
+          "A timed exam keeps the question, countdown and answer sheet together.",
       },
       {
         image: jago4,
