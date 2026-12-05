@@ -27,7 +27,7 @@ for (const name of (await readdir(originals))
   entries.push({
     name,
     source: `provenance/originals/${name}`,
-    sourceRepository: "https://github.com/ddsuhaimi/my-portofolio",
+    sourceRepository: "https://github.com/ddsuhaimi/ddsuhaimi.github.io",
     sourceSha256: hash(source),
     publishedSource: `src/assets/projects/${name}`,
     publishedSha256: hash(result),
@@ -40,7 +40,11 @@ for (const name of (await readdir(originals))
         ? "Patient activity feed excluded."
         : name.startsWith("simrs")
           ? "Aggregate dashboard only; no patient names or identifiers visible."
-          : name.startsWith("chrommandr")
+          : name === "jagoasn-1.jpg"
+            ? "Dashboard captured Dec 2026 from the redesigned app; leaderboard rows (other users' names) were covered at capture time. Raw capture is kept outside the repo. Avatar and stats belong to the portfolio owner's account."
+            : /^jagoasn-(screenshot|2|4)\.jpg$/.test(name)
+              ? "Redesigned app captured Dec 2026; no other users' data visible. Account avatar and results belong to the portfolio owner."
+              : name.startsWith("chrommandr")
             ? "Browser chrome, tabs, address bar and desktop UI excluded."
             : "Project UI; no contact, patient, or account identifiers visible. Account display name Dedi belongs to the portfolio owner.",
   });

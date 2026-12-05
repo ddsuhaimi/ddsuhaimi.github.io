@@ -21,14 +21,14 @@ export const projectImages: Record<string, ProjectImages> = {
     gallery: [
       {
         image: jago1,
-        alt: "JagoASN learning dashboard with try-out and study menus",
+        alt: "JagoASN dashboard with average score, rank, completed try-outs and score trend",
         caption:
-          "A learning dashboard connects practice tests, results, and progress.",
+          "A dashboard connects practice tests, results, rank, and score trend.",
       },
       {
         image: jago2,
-        alt: "JagoASN subscription comparison",
-        caption: "Subscription plans present the available study packages.",
+        alt: "JagoASN package and pricing page with bundle plans",
+        caption: "Bundle plans present the available study packages and pricing.",
       },
       {
         image: jago3,
@@ -38,8 +38,8 @@ export const projectImages: Record<string, ProjectImages> = {
       },
       {
         image: jago4,
-        alt: "JagoASN exam answer review",
-        caption: "Answer review supports the next round of preparation.",
+        alt: "JagoASN answer review with score summary, explanation and question navigator",
+        caption: "Answer review shows the score breakdown and explanations for the next round.",
       },
     ],
   },

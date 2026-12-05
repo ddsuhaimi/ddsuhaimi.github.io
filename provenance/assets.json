@@ -5,7 +5,7 @@
     {
       "name": "chrommandr-1.jpg",
       "source": "provenance/originals/chrommandr-1.jpg",
-      "sourceRepository": "https://github.com/ddsuhaimi/my-portofolio",
+      "sourceRepository": "https://github.com/ddsuhaimi/ddsuhaimi.github.io",
       "sourceSha256": "d36a8ccd8371cb6bdd35ca25e7d88b7b4899aad296b84186b25d940e2fde5156",
       "publishedSource": "src/assets/projects/chrommandr-1.jpg",
       "publishedSha256": "92733f56920ae223f734653b5897eb5c345820266931701fac53fe1321e87793",
@@ -22,7 +22,7 @@
     {
       "name": "chrommandr-screenshot.jpg",
       "source": "provenance/originals/chrommandr-screenshot.jpg",
-      "sourceRepository": "https://github.com/ddsuhaimi/my-portofolio",
+      "sourceRepository": "https://github.com/ddsuhaimi/ddsuhaimi.github.io",
       "sourceSha256": "7f87352fd98eb4e1c842b944f95830891b38d7c2a9e82613f36d6f7212691176",
       "publishedSource": "src/assets/projects/chrommandr-screenshot.jpg",
       "publishedSha256": "6692a50d46b24a08a9c7c835e9f4bd08aaafe76d00ab090ba572c800b6b42733",
@@ -39,27 +39,27 @@
     {
       "name": "jagoasn-1.jpg",
       "source": "provenance/originals/jagoasn-1.jpg",
-      "sourceRepository": "https://github.com/ddsuhaimi/my-portofolio",
-      "sourceSha256": "3b16213ef768d0227a64f4aaad0628f61efdb17809a37ba8e4f44ba4876c6978",
+      "sourceRepository": "https://github.com/ddsuhaimi/ddsuhaimi.github.io",
+      "sourceSha256": "6196a1b758c2d4baee8f95b0284bdf23055ea87f994b59b3ce84939204d3e715",
       "publishedSource": "src/assets/projects/jagoasn-1.jpg",
-      "publishedSha256": "0206dda92b6bc8b83cd98e78d04837907db2f3cab31f6290eee8bb508632a2c3",
+      "publishedSha256": "c140752056ce19b55276b5bd0e9617def31dfa02ba6f9d92747736a588e7870d",
       "transform": "Metadata stripped, JPEG re-encoded",
-      "privacyReview": "Project UI; no contact, patient, or account identifiers visible. Account display name Dedi belongs to the portfolio owner."
+      "privacyReview": "Dashboard captured Dec 2026 from the redesigned app; leaderboard rows (other users' names) were covered at capture time. Raw capture is kept outside the repo. Avatar and stats belong to the portfolio owner's account."
     },
     {
       "name": "jagoasn-2.jpg",
       "source": "provenance/originals/jagoasn-2.jpg",
-      "sourceRepository": "https://github.com/ddsuhaimi/my-portofolio",
-      "sourceSha256": "319c479e399d97d013e929a9c4a1f27424272ac12c0550d8bbb7e9d2e9e6b47d",
+      "sourceRepository": "https://github.com/ddsuhaimi/ddsuhaimi.github.io",
+      "sourceSha256": "9eefae95d5d47c688eccaf3d8d103a98e7795d7d78a47f0e4b220f97a3f15dd4",
       "publishedSource": "src/assets/projects/jagoasn-2.jpg",
-      "publishedSha256": "09aea4ef1fa400aeda50b5146d23fbc590898b260d5c9483c353ca911cf877d6",
+      "publishedSha256": "c766dd075e90367cf993c9492d7276297b608bb2f1cb94baeb4f0a2b23f911ca",
       "transform": "Metadata stripped, JPEG re-encoded",
-      "privacyReview": "Project UI; no contact, patient, or account identifiers visible. Account display name Dedi belongs to the portfolio owner."
+      "privacyReview": "Redesigned app captured Dec 2026; no other users' data visible. Account avatar and results belong to the portfolio owner."
     },
     {
       "name": "jagoasn-3.jpg",
       "source": "provenance/originals/jagoasn-3.jpg",
-      "sourceRepository": "https://github.com/ddsuhaimi/my-portofolio",
+      "sourceRepository": "https://github.com/ddsuhaimi/ddsuhaimi.github.io",
       "sourceSha256": "58e5c92f2bec37f38c49f8c3c05a0862d8b3731fd4bb357ae99712abbda5dca0",
       "publishedSource": "src/assets/projects/jagoasn-3.jpg",
       "publishedSha256": "27e4458856c8ed5749b794a7e38752d4c3704a0bf81665dbdbb181d549c0030a",
@@ -69,27 +69,27 @@
     {
       "name": "jagoasn-4.jpg",
       "source": "provenance/originals/jagoasn-4.jpg",
-      "sourceRepository": "https://github.com/ddsuhaimi/my-portofolio",
-      "sourceSha256": "ef7f8ddcffee25dcd7af8de8ec33b7116e45cdb28a4d2cc9498de0f78ad1ac9a",
+      "sourceRepository": "https://github.com/ddsuhaimi/ddsuhaimi.github.io",
+      "sourceSha256": "2daecb04351da7f11aae8dec05bbd613660f54e40d856df1f055c75444f952f5",
       "publishedSource": "src/assets/projects/jagoasn-4.jpg",
-      "publishedSha256": "b9359ad4a802e9628ce107476895fb538ac14db42ec94b7ca56687745b900985",
+      "publishedSha256": "4d0459d97a00e96c08e44d76994ae646d657cb96458d9a5e47bcbafc77dcd8c1",
       "transform": "Metadata stripped, JPEG re-encoded",
-      "privacyReview": "Project UI; no contact, patient, or account identifiers visible. Account display name Dedi belongs to the portfolio owner."
+      "privacyReview": "Redesigned app captured Dec 2026; no other users' data visible. Account avatar and results belong to the portfolio owner."
     },
     {
       "name": "jagoasn-screenshot.jpg",
       "source": "provenance/originals/jagoasn-screenshot.jpg",
-      "sourceRepository": "https://github.com/ddsuhaimi/my-portofolio",
-      "sourceSha256": "5b880e13f5279ac2e58867dd283ff5f982f208085e6f317d34ab889aa8864674",
+      "sourceRepository": "https://github.com/ddsuhaimi/ddsuhaimi.github.io",
+      "sourceSha256": "b29460531a4803fff5ddacb73d9808e6d5f006daebc01d3dd436717cd7a9a683",
       "publishedSource": "src/assets/projects/jagoasn-screenshot.jpg",
-      "publishedSha256": "7a003582b8f66dab38b9f6feeb9881ef0ddd14bec13562f416e77d32ee13a193",
+      "publishedSha256": "8e0adace1bfa4f74494e2344c943a68db2f3a7f903fee51c3e6ed7305809e94f",
       "transform": "Metadata stripped, JPEG re-encoded",
-      "privacyReview": "Project UI; no contact, patient, or account identifiers visible. Account display name Dedi belongs to the portfolio owner."
+      "privacyReview": "Redesigned app captured Dec 2026; no other users' data visible. Account avatar and results belong to the portfolio owner."
     },
     {
       "name": "simrs-1.jpg",
       "source": "provenance/originals/simrs-1.jpg",
-      "sourceRepository": "https://github.com/ddsuhaimi/my-portofolio",
+      "sourceRepository": "https://github.com/ddsuhaimi/ddsuhaimi.github.io",
       "sourceSha256": "47db30cf7c464da9c0348a5f202451a6f08f2eaa0f6747fad07be56f9ac73112",
       "publishedSource": "src/assets/projects/simrs-1.jpg",
       "publishedSha256": "af9d46e8c125309c51f6272a551ab801d41a08d6549fe3f40dfa51bc5feffc79",
@@ -106,7 +106,7 @@
     {
       "name": "simrs-2.jpg",
       "source": "provenance/originals/simrs-2.jpg",
-      "sourceRepository": "https://github.com/ddsuhaimi/my-portofolio",
+      "sourceRepository": "https://github.com/ddsuhaimi/ddsuhaimi.github.io",
       "sourceSha256": "786fc51a43404652ff10008ca832e6d1a512d750d23d16d297bb1b2e9058872a",
       "publishedSource": "src/assets/projects/simrs-2.jpg",
       "publishedSha256": "f0612c0d408aa49ba444018d3c2a56ebdbfff6202ebc2a0de6b451192e4a5f36",
@@ -123,7 +123,7 @@
     {
       "name": "simrs-screenshot.jpg",
       "source": "provenance/originals/simrs-screenshot.jpg",
-      "sourceRepository": "https://github.com/ddsuhaimi/my-portofolio",
+      "sourceRepository": "https://github.com/ddsuhaimi/ddsuhaimi.github.io",
       "sourceSha256": "51c8296d71015ffae5290f4ded45b0d0628e822c962272bb84d41b2896ad1448",
       "publishedSource": "src/assets/projects/simrs-screenshot.jpg",
       "publishedSha256": "e768ddd84826dc07f3146e786f535e2ac14f1966ee4f06149f830258673aa018",
