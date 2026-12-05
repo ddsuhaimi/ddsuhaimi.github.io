@@ -40,51 +40,51 @@
       "name": "jagoasn-1.jpg",
       "source": "provenance/originals/jagoasn-1.jpg",
       "sourceRepository": "https://github.com/ddsuhaimi/ddsuhaimi.github.io",
-      "sourceSha256": "6196a1b758c2d4baee8f95b0284bdf23055ea87f994b59b3ce84939204d3e715",
+      "sourceSha256": "c7b28ec54f232ece9f870f4c6410cb3b57a0e071bdc1ae9e8a90aaabdff1f56c",
       "publishedSource": "src/assets/projects/jagoasn-1.jpg",
-      "publishedSha256": "c140752056ce19b55276b5bd0e9617def31dfa02ba6f9d92747736a588e7870d",
+      "publishedSha256": "da2afb9bd1af01dc75d98bb42472c5dae878f041a3d8879ea4479084478bfb0f",
       "transform": "Metadata stripped, JPEG re-encoded",
-      "privacyReview": "Dashboard captured Dec 2026 from the redesigned app; leaderboard rows (other users' names) were covered at capture time. Raw capture is kept outside the repo. Avatar and stats belong to the portfolio owner's account."
+      "privacyReview": "Dashboard captured Dec 2026 at 2x from the redesigned app; leaderboard rows (other users' names) were covered at capture time. Raw capture is kept outside the repo. Avatar and stats belong to the portfolio owner's account."
     },
     {
       "name": "jagoasn-2.jpg",
       "source": "provenance/originals/jagoasn-2.jpg",
       "sourceRepository": "https://github.com/ddsuhaimi/ddsuhaimi.github.io",
-      "sourceSha256": "9eefae95d5d47c688eccaf3d8d103a98e7795d7d78a47f0e4b220f97a3f15dd4",
+      "sourceSha256": "8e7488a4e31c7881f17017d6bed3ea35804c9bbe9b3b50388294108baaebc792",
       "publishedSource": "src/assets/projects/jagoasn-2.jpg",
-      "publishedSha256": "c766dd075e90367cf993c9492d7276297b608bb2f1cb94baeb4f0a2b23f911ca",
+      "publishedSha256": "8251968606155e4bd335b8e98079605faf41eecc5ad91022fc9d417eab57f6ef",
       "transform": "Metadata stripped, JPEG re-encoded",
-      "privacyReview": "Redesigned app captured Dec 2026; no other users' data visible. Account avatar and results belong to the portfolio owner."
+      "privacyReview": "Redesigned app captured Dec 2026 at 2x; no other users' data visible. Account avatar and results belong to the portfolio owner."
     },
     {
       "name": "jagoasn-3.jpg",
       "source": "provenance/originals/jagoasn-3.jpg",
       "sourceRepository": "https://github.com/ddsuhaimi/ddsuhaimi.github.io",
-      "sourceSha256": "9d9b645378d9b130fd08c88f7f9192efdb7887a95b9ccc200a537816e1b6abee",
+      "sourceSha256": "0962029cea82224989facb1db1a7b1fe3ea94a33520b09dfb0aa4f010d3f4a8e",
       "publishedSource": "src/assets/projects/jagoasn-3.jpg",
-      "publishedSha256": "fad797f1d4781ffc90c3925bda45200b57c426a3f2266dee2fd8425b97088580",
+      "publishedSha256": "0e8de8853b380546022788a09186578c0c16e07602d6faf1bf9d71ceab9a99af",
       "transform": "Metadata stripped, JPEG re-encoded",
-      "privacyReview": "Redesigned app captured Dec 2026; no other users' data visible. Account avatar and results belong to the portfolio owner."
+      "privacyReview": "Redesigned app captured Dec 2026 at 2x; no other users' data visible. Account avatar and results belong to the portfolio owner."
     },
     {
       "name": "jagoasn-4.jpg",
       "source": "provenance/originals/jagoasn-4.jpg",
       "sourceRepository": "https://github.com/ddsuhaimi/ddsuhaimi.github.io",
-      "sourceSha256": "2daecb04351da7f11aae8dec05bbd613660f54e40d856df1f055c75444f952f5",
+      "sourceSha256": "2e906af24d64a7f1c84dd27611ab54de21ccb1e07f646f6060cde6db74f04538",
       "publishedSource": "src/assets/projects/jagoasn-4.jpg",
-      "publishedSha256": "4d0459d97a00e96c08e44d76994ae646d657cb96458d9a5e47bcbafc77dcd8c1",
+      "publishedSha256": "42cf9754548cd0b249e2455634df18bad84b88dd2171b1aae7184dafb7eb2723",
       "transform": "Metadata stripped, JPEG re-encoded",
-      "privacyReview": "Redesigned app captured Dec 2026; no other users' data visible. Account avatar and results belong to the portfolio owner."
+      "privacyReview": "Redesigned app captured Dec 2026 at 2x; no other users' data visible. Account avatar and results belong to the portfolio owner."
     },
     {
       "name": "jagoasn-screenshot.jpg",
       "source": "provenance/originals/jagoasn-screenshot.jpg",
       "sourceRepository": "https://github.com/ddsuhaimi/ddsuhaimi.github.io",
-      "sourceSha256": "b29460531a4803fff5ddacb73d9808e6d5f006daebc01d3dd436717cd7a9a683",
+      "sourceSha256": "9c6415c0f26d962bc86667fe6a274d195562c1720d70df5bf90f1d0725811da1",
       "publishedSource": "src/assets/projects/jagoasn-screenshot.jpg",
-      "publishedSha256": "8e0adace1bfa4f74494e2344c943a68db2f3a7f903fee51c3e6ed7305809e94f",
+      "publishedSha256": "cfe7b89855a5995a44c795a35148bdd0127c6e09c4eae0bd9c38206e9f3e0109",
       "transform": "Metadata stripped, JPEG re-encoded",
-      "privacyReview": "Redesigned app captured Dec 2026; no other users' data visible. Account avatar and results belong to the portfolio owner."
+      "privacyReview": "Redesigned app captured Dec 2026 at 2x; no other users' data visible. Account avatar and results belong to the portfolio owner."
     },
     {
       "name": "simrs-1.jpg",

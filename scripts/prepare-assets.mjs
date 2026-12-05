@@ -22,7 +22,11 @@ for (const name of (await readdir(originals))
   const source = await readFile(new URL(name, originals));
   let image = sharp(source);
   if (crops[name]) image = image.extract(crops[name]);
-  const result = await image.jpeg({ quality: 94, mozjpeg: true }).toBuffer();
+  // JagoASN captures are 2x (3024px wide): keep full chroma so small text stays crisp.
+  const isJago = name.startsWith("jagoasn");
+  const result = await image
+    .jpeg(isJago ? { quality: 92, mozjpeg: true, chromaSubsampling: "4:4:4" } : { quality: 94, mozjpeg: true })
+    .toBuffer();
   await writeFile(new URL(name, output), result);
   entries.push({
     name,
@@ -41,9 +45,9 @@ for (const name of (await readdir(originals))
         : name.startsWith("simrs")
           ? "Aggregate dashboard only; no patient names or identifiers visible."
           : name === "jagoasn-1.jpg"
-            ? "Dashboard captured Dec 2026 from the redesigned app; leaderboard rows (other users' names) were covered at capture time. Raw capture is kept outside the repo. Avatar and stats belong to the portfolio owner's account."
+            ? "Dashboard captured Dec 2026 at 2x from the redesigned app; leaderboard rows (other users' names) were covered at capture time. Raw capture is kept outside the repo. Avatar and stats belong to the portfolio owner's account."
             : /^jagoasn-(screenshot|2|3|4)\.jpg$/.test(name)
-              ? "Redesigned app captured Dec 2026; no other users' data visible. Account avatar and results belong to the portfolio owner."
+              ? "Redesigned app captured Dec 2026 at 2x; no other users' data visible. Account avatar and results belong to the portfolio owner."
               : name.startsWith("chrommandr")
             ? "Browser chrome, tabs, address bar and desktop UI excluded."
             : "Project UI; no contact, patient, or account identifiers visible. Account display name Dedi belongs to the portfolio owner.",
